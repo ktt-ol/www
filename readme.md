@@ -18,6 +18,30 @@ You'll need [Zola](https://www.getzola.org/) for generating the static site and
 Python for generating the photo albums. You may install the tools locally or use
 the provided `nix` devshell.
 
+### Nix setup
+
+To use the devshell on a system other than NixOS, install Nix as described on
+<https://nixos.org/download/>:
+
+```sh
+sh <(curl --proto '=https' --tlsv1.2 -L https://nixos.org/nix/install) --daemon
+```
+
+Enable flakes by adding this line to `/etc/nix/nix.conf`:
+
+```
+experimental-features = nix-command flakes
+```
+
+Restart the daemon with `sudo systemctl restart nix-daemon`, open a new shell
+and run `nix develop` in this directory.
+
+With [direnv](https://direnv.net/), run `direnv allow` once instead, and the
+devshell loads automatically when you enter the directory. Put personal
+additions into `.envrc.local`, which is loaded as well and ignored by git.
+
+### Starting Zola
+
 Run `zola serve` to build the site and run a local server:
 
 ```sh
