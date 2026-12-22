@@ -5,14 +5,17 @@ template = "impressum.html"
 [extra]
 bgb_vorstand = [
     "Patrick Günther",
+    "Claas Simon Willers",
     "André Schäfer",
-    "Christian Beyer",
+    "Franz Robben",
+    "Johannes Bornhold",
 ]
 bgb_erweitert = [
     "Nils Wollenteit (Schließfachmanagement)",
     "Timucin Lauenroth (Radstelle)",
     "Anna Gillert (Jugendprojekte)",
     "Tjark Nieber (Lasercutter)",
-    "Erik Eilerts (Holzwerkstatt)",
+    "Erik Eilers (Holzwerkstatt)",
+    "Andreas Müller (Koordination und Vorstandsunterstützung)",
 ]
 +++
