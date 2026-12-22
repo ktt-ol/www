@@ -11,4 +11,4 @@
 
 /static/processed_images
 .direnv/
-.envrc
+.envrc.local

@@ -36,6 +36,10 @@ experimental-features = nix-command flakes
 Restart the daemon with `sudo systemctl restart nix-daemon`, open a new shell
 and run `nix develop` in this directory.
 
+With [direnv](https://direnv.net/), run `direnv allow` once instead, and the
+devshell loads automatically when you enter the directory. Put personal
+additions into `.envrc.local`, which is loaded as well and ignored by git.
+
 ### Starting Zola
 
 Run `zola serve` to build the site and run a local server:
