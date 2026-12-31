@@ -48,35 +48,36 @@ Das Ganze wäre ohne die rege Teilnahme am DI.DAY in Oldenburg nicht möglich ge
 
 ### Danke!
 
-**Wir danken daher allen Menschen, die den Mut hatten, die sich aufgerafft haben, um zu unserer Veranstaltung zum DI.DAY zu kommen.**
-Wir bedanken uns besonders bei den **Menschen, die geblieben sind**. Die nun regelmäßig dabei sind.
-**Menschen, die eigene Flyer und Ideen mitgebracht haben**.
+Wir danken daher allen Menschen, die den Mut hatten, die sich aufgerafft haben, um zu unserer Veranstaltung zum DI.DAY zu kommen.
+Wir bedanken uns besonders bei den Menschen, die geblieben sind. Die nun regelmäßig dabei sind.
+Menschen, die eigene Flyer und Ideen mitgebracht haben.
 Menschen, die sich Gedanken darüber gemacht haben, welche Themen besprochen werden sollten.
-**Menschen, die gemeinsam etwas ändern wollen.**
+Menschen, die gemeinsam etwas ändern wollen.
 Menschen, die bei der Organisation einspringen, wenn jemand anderes ausfällt und Menschen, die einfach oft dabei sind.
 
-Wir bedanken uns auch bei den **Menschen, welche den DI.DAY ins Leben gerufen haben**.
-Auch bedanken wir uns bei den **Menschen, welche Material zu Veranstaltungen bereitgestellt haben**, z.B. um Flyer zu gestalten oder um Termine zum DI.DAY zu verwalten.
-Auch bedanken wir uns bei den **Menschen im Mainframe**, welche die DI.DAY Veranstaltung möglich machen.
+Wir bedanken uns auch bei den Menschen, welche den DI.DAY ins Leben gerufen haben.
+Auch bedanken wir uns bei den Menschen, welche Material zu Veranstaltungen bereitgestellt haben, z.B. um Flyer zu gestalten oder um Termine zum DI.DAY zu verwalten.
+Auch bedanken wir uns bei den Menschen im Mainframe, welche die DI.DAY Veranstaltung möglich machen.
 
 Die Entwicklung im Jahr 2026 war echt enorm!
+
 Wir haben zum Ende des Jahres eine regelmäßige Veranstaltung, die meistens gut besucht wird. Das war am Anfang des Jahres, als es noch kaum Organisation zu den Terminen gab, noch gar nicht sicher.
 
 {{ resize_image(path="/media/blog/2026/did/diday_treffen.jpg", height=500, width=800, op="fit") }}
 
 ## Ausblick auf das Jahr 2027
 
-**Wir werden weitermachen.**
+Wir werden weitermachen.
 Der **DI.DAY Oldenburg findet auch 2027 an jedem 1. Sonntag im Monat im Mainframe, von 18:00 bis 21:00 Uhr** statt.
 Der erste Termin am 3. Januar wird eine einfache Diskussionsrunde, da wir an dem Tag nicht mit vielen Teilnehmern rechnen.
 
 Danach wollen wir aber durchstarten mit einem regelmäßigen Programm zu jedem Termin. Mindestens sollte ein bestimmtes Thema im Mittelpunkt stehen, dazu soll es regelmäßiger Vorträge geben, welche als Ausgangspunkt für die Diskussion dienen.
 
-Somit wird jeder DI.DAY Termin ein wenig anders und es gibt regelmäßig **neue Impulse, neue Denkanstöße, neue Alternativen zum Ausprobieren**, sodass es sich lohnt, wiederzukommen.
+Somit wird jeder DI.DAY Termin ein wenig anders und es gibt regelmäßig neue Impulse, neue Denkanstöße, neue Alternativen zum Ausprobieren, sodass es sich lohnt, wiederzukommen.
 
 Wir arbeiten daran, mehr Menschen zu erreichen. Zurzeit erreichen wir meistens Menschen, die sich sowieso schon mit dem Thema digitale Unabhängigkeit beschäftigt haben. Daher wollen wir 2027 versuchen, auch Menschen zu erreichen, welche nicht technisch versiert sind und sich weniger Gedanken darüber machen.
 
 ## Folge uns!
-Es gibt nun einen **offiziellen Mastodon Account für den DI.DAY Oldenburg**, über den Termine und Veranstaltungshinweise geteilt werden: [DI.DAY Oldenburg auf Mastodon](https://chaos.social/@diday_ol)
+Es gibt nun einen offiziellen Mastodon Account für den DI.DAY Oldenburg, über den Termine und Veranstaltungshinweise geteilt werden: [DI.DAY Oldenburg auf Mastodon](https://chaos.social/@diday_ol)
 
 {{ resize_image(path="/media/blog/2026/did/251218-Kommunikation-_DIDAY2.jpg", height=500, width=300, op="fit") }}
