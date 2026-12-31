@@ -78,10 +78,16 @@ Danach wollen wir aber durchstarten mit einem regelmäßigen Programm zu jedem T
 
 Somit wird jeder DI.DAY Termin ein wenig anders und es gibt regelmäßig neue Impulse, neue Denkanstöße, neue Alternativen zum Ausprobieren, sodass es sich lohnt, wiederzukommen.
 
-Wir arbeiten daran, mehr Menschen zu erreichen. Zurzeit erreichen wir meistens Menschen, die sich sowieso schon mit dem Thema digitale Unabhängigkeit beschäftigt haben. Daher wollen wir 2027 versuchen, auch Menschen zu erreichen, welche nicht technisch versiert sind und sich weniger Gedanken darüber machen.
+In 2027 wollen wir uns als Initiative mehr vernetzen und Menschen erreichen, die
+sich nicht so aktiv mit Technik beschäftigen. Wir wollen informieren und
+aufzeigen, was es für tolle neue Angebote gibt, und allen Interessierten beim
+Ausprobieren und Wechseln helfen.
 
-## Folge uns!
+
+## Folgt uns und macht mit!
 
 Es gibt nun einen offiziellen Mastodon Account für den DI.DAY Oldenburg, über den Termine und Veranstaltungshinweise geteilt werden: [DI.DAY Oldenburg auf Mastodon](https://chaos.social/@diday_ol)
+
+Kommt vorbei oder schreibt uns an, egal, ob ihr Hilfe wollt, Unterstützung anbieten oder einfach mitmachen möchtet.
 
 {{ resize_image(path="/media/blog/2026/did/251218-Kommunikation-_DIDAY2.jpg", height=500, width=300, op="fit") }}
