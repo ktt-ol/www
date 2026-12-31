@@ -33,7 +33,7 @@ Es gab in diesem Jahr Vorträge
 
 Das Treffen wurde von einem Experiment, einem Versuch, mit nur wenigen Teilnehmern, zu einer regelmäßigen Veranstaltung mit Rahmnprogramm.
 
- resize_image(path="content/blog/2026/diday_images/fediverse_vortrag.jpg", height=500, width=800, op="fit")
+{{ resize_image(path="/media/blog/2026/did/fediverse_vortrag.jpg", height=500, width=800, op="fit") }}
 
 ### Es hat sich ein Orga-Team gefunden
 Auch intern hat sich vieles über das Jahr hinweg in entwickelt. Aus einer losen Gruppe von Interessierten hat sich ein festes Team herausgebildet, um die nächste Veranstaltung, diesen Blogpost, Termine, Flyer, sowie das Rahmenprogramm für den nächsten Termin zu entwickeln.
@@ -41,7 +41,7 @@ Auch intern hat sich vieles über das Jahr hinweg in entwickelt. Aus einer losen
 Das ganze wäre ohne die rege Teilname am Di.Day in Oldenburg nicht möglich geworden.
 Über den Di.Day sind Leute ins Mainframe gekommen, die dort noch nie waren. Und einige davon kommen nun regelmäßig. Manche sind teil des Teams rund um den Di.Day geworden. Andere kommen regelmäßig, um mit ihrer Expertise zu bestimmten Themen beizusteuern.
 
-resize_image(path="/media/blog/2026/did/immich_vortrag.jpg", height=500, width=800, op="fit")
+{{ resize_image(path="/media/blog/2026/did/immich_vortrag.jpg", height=500, width=800, op="fit") }}
 
 ### Danke!
 **Wir danken daher allen Menschen, die den Mut hatten, die sich aufgerafft haben, um zu unserer Veranstaltung zum Di.Day zu kommen.**
@@ -58,7 +58,7 @@ Auch bedanken wir uns, bei den **Menschen im Mainframe**, welche die Di.Day Vera
 Die Entwicklung im Jahr 2026 war echt enorm!
 Wir haben zum Ende des Jahres eine regelmäßige Veranstaltung, die meistens gut besucht wird. Das war am Anfang des Jahres, als es noch kaum Organisation zu den Terminen gab, noch gar nicht sicher.
 
-resize_image(path="/media/blog/2026/did/diday_menschen.jpg", height=500, width=800, op="fit")
+{{ resize_image(path="/media/blog/2026/did/diday_treffen.jpg", height=500, width=800, op="fit") }}
 
 ## Ausblick auf das Jahr 2027
 
