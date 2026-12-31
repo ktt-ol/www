@@ -17,7 +17,9 @@ thumbnail = "/media/blog/2026/did/diday-oldenburg.png"
 [DI.DAY](https://di.day/) statt, der Digital Independence Day,
 um sich über Wege in die digitale Unabhängigkeit auszutauschen.
 
+<p>
 {{ resize_image(path="/media/blog/2026/did/diday-oldenburg.png", height=100, width=200, op="fit") }}
+</p>
 
 Daher wollen wir in diesem Blogpost einen Rückblick über die vergangenen Veranstaltungen geben, sowie einen Ausblick auf das, was im nächsten Jahr auf uns zukommt.
 
