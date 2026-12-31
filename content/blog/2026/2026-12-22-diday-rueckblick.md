@@ -67,9 +67,12 @@ Wir haben zum Ende des Jahres eine regelmäßige Veranstaltung, die meistens gut
 
 ## Ausblick auf das Jahr 2027
 
-Wir werden weitermachen.
-Der **DI.DAY Oldenburg findet auch 2027 an jedem 1. Sonntag im Monat im Mainframe, von 18:00 bis 21:00 Uhr** statt.
-Der erste Termin am 3. Januar wird eine einfache Diskussionsrunde, da wir an dem Tag nicht mit vielen Teilnehmern rechnen.
+Wir werden weitermachen. Der **DI.DAY Oldenburg findet auch 2027 an jedem 1.
+Sonntag im Monat im Mainframe, von 18:00 bis 21:00 Uhr** statt. Der erste Termin
+am 3. Januar wird eine offene Diskussionsrunde. Kommt gerne vorbei und bringt
+eure Fragen und Ideen mit, egal ob ihr mithelfen wollt oder ob ihr Hilfe oder
+Austausch sucht. Wir wollen das Treffen auch nutzen, um die ersten
+Veranstaltungen für 2027 vorzubereiten. Ihr könnt direkt mitmachen.
 
 Danach wollen wir aber durchstarten mit einem regelmäßigen Programm zu jedem Termin. Mindestens sollte ein bestimmtes Thema im Mittelpunkt stehen, dazu soll es regelmäßiger Vorträge geben, welche als Ausgangspunkt für die Diskussion dienen.
 
@@ -78,6 +81,7 @@ Somit wird jeder DI.DAY Termin ein wenig anders und es gibt regelmäßig neue Im
 Wir arbeiten daran, mehr Menschen zu erreichen. Zurzeit erreichen wir meistens Menschen, die sich sowieso schon mit dem Thema digitale Unabhängigkeit beschäftigt haben. Daher wollen wir 2027 versuchen, auch Menschen zu erreichen, welche nicht technisch versiert sind und sich weniger Gedanken darüber machen.
 
 ## Folge uns!
+
 Es gibt nun einen offiziellen Mastodon Account für den DI.DAY Oldenburg, über den Termine und Veranstaltungshinweise geteilt werden: [DI.DAY Oldenburg auf Mastodon](https://chaos.social/@diday_ol)
 
 {{ resize_image(path="/media/blog/2026/did/251218-Kommunikation-_DIDAY2.jpg", height=500, width=300, op="fit") }}
