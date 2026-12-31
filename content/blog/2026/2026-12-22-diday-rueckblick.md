@@ -13,7 +13,7 @@ Typ = ["Projekt"]
 thumbnail = "/media/blog/2026/did/diday-oldenburg.png"
 +++
 
-Seit März 2026 findet im Mainframe jeden ersten Sonntag im Monat der
+[Seit März 2026](@/blog/2026/2026-02-03-di-day.md) findet im Mainframe jeden ersten Sonntag im Monat der
 [DI.DAY](https://di.day/) statt, der Digital Independence Day,
 um sich über Wege in die digitale Unabhängigkeit auszutauschen.
 
