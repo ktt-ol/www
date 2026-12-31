@@ -1,7 +1,7 @@
 +++
 title = "Ein Jahr DI.DAY – Rückblick 2026"
-date = "2026-12-22T19:42:00"
-updated = "2026-12-22T19:42:00"
+date = "2026-12-31T19:42:00"
+updated = "2026-12-31T19:42:00"
 description = "DI.DAY Oldenburg Rückblick 2026 und Ausblick 2027"
 authors = ["Shi", "Johbo"]
 
